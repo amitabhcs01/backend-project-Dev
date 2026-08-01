@@ -1,0 +1,25 @@
+# Java / Gradle
+.gradle/
+build/
+*.class
+*.log
+
+# Node / Frontend
+node_modules/
+dist/
+.eslintcache
+
+# IDE / System
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+
+# Agent cache/logs
+.gemini/
+.agents/
+.system_generated/
